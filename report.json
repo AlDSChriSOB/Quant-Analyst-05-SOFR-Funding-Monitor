@@ -1,0 +1,305 @@
+{
+  "matched_dates": 2143,
+  "unmatched_sofr_dates": 0,
+  "unmatched_effr_dates": 12,
+  "spread_tested_dates": 2083,
+  "dispersion_tested_dates": 2081,
+  "missing_dispersion_dates": 2,
+  "alert_days": 25,
+  "alert_counts": {
+    "spread": 24,
+    "dispersion": 11
+  },
+  "alerts": [
+    {
+      "effective_date": "2018-06-29",
+      "flags": "spread",
+      "spread_bp": 21.0,
+      "spread_prior_median_bp": 2.0,
+      "spread_alert_distance_bp": 18.5325,
+      "repo_iqr_bp": 12.0,
+      "iqr_prior_median_bp": 9.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2018-12-31",
+      "flags": "spread+dispersion",
+      "spread_bp": 60.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 25.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2019-01-02",
+      "flags": "spread+dispersion",
+      "spread_bp": 75.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 19.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2019-01-03",
+      "flags": "spread",
+      "spread_bp": 30.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 8.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2019-01-31",
+      "flags": "spread",
+      "spread_bp": 18.0,
+      "spread_prior_median_bp": 2.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 10.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2019-02-28",
+      "flags": "spread",
+      "spread_bp": 18.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 9.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2019-03-29",
+      "flags": "spread+dispersion",
+      "spread_bp": 22.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 62.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2019-04-30",
+      "flags": "spread",
+      "spread_bp": 31.0,
+      "spread_prior_median_bp": 0.5,
+      "spread_alert_distance_bp": 18.5325,
+      "repo_iqr_bp": 12.0,
+      "iqr_prior_median_bp": 9.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2019-07-05",
+      "flags": "spread",
+      "spread_bp": 17.0,
+      "spread_prior_median_bp": 2.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 10.0,
+      "iqr_prior_median_bp": 9.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2019-09-17",
+      "flags": "spread+dispersion",
+      "spread_bp": 295.0,
+      "spread_prior_median_bp": 2.0,
+      "spread_alert_distance_bp": 22.239,
+      "repo_iqr_bp": 85.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2019-09-18",
+      "flags": "spread+dispersion",
+      "spread_bp": 30.0,
+      "spread_prior_median_bp": 2.5,
+      "spread_alert_distance_bp": 18.5325,
+      "repo_iqr_bp": 50.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2019-09-30",
+      "flags": "spread",
+      "spread_bp": 45.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 22.239,
+      "repo_iqr_bp": 15.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2019-10-31",
+      "flags": "spread",
+      "spread_bp": 18.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 14.826,
+      "repo_iqr_bp": 12.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2020-03-04",
+      "flags": "spread",
+      "spread_bp": 14.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 6.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2020-03-17",
+      "flags": "spread+dispersion",
+      "spread_bp": 29.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 24.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2020-03-18",
+      "flags": "spread",
+      "spread_bp": -15.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 8.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2020-03-19",
+      "flags": "spread",
+      "spread_bp": -14.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 6.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2020-03-23",
+      "flags": "spread",
+      "spread_bp": -13.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 3.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2023-12-28",
+      "flags": "dispersion",
+      "spread_bp": 7.0,
+      "spread_prior_median_bp": -1.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 20.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2024-09-30",
+      "flags": "spread",
+      "spread_bp": 13.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 14.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2024-10-01",
+      "flags": "spread+dispersion",
+      "spread_bp": 22.0,
+      "spread_prior_median_bp": 1.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 22.0,
+      "iqr_prior_median_bp": 8.5,
+      "iqr_distance_bp": 11.1195,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2024-12-26",
+      "flags": "spread+dispersion",
+      "spread_bp": 20.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 20.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2024-12-27",
+      "flags": "spread+dispersion",
+      "spread_bp": 13.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 17.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": false
+    },
+    {
+      "effective_date": "2024-12-31",
+      "flags": "spread+dispersion",
+      "spread_bp": 16.0,
+      "spread_prior_median_bp": 0.0,
+      "spread_alert_distance_bp": 12,
+      "repo_iqr_bp": 20.0,
+      "iqr_prior_median_bp": 7.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    },
+    {
+      "effective_date": "2025-10-31",
+      "flags": "spread",
+      "spread_bp": 36.0,
+      "spread_prior_median_bp": 6.0,
+      "spread_alert_distance_bp": 22.239,
+      "repo_iqr_bp": 14.0,
+      "iqr_prior_median_bp": 8.0,
+      "iqr_distance_bp": 10,
+      "within_three_calendar_days_of_month_end": true
+    }
+  ],
+  "sources": {
+    "SOFR": {
+      "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-03&endDate=2026-10-31&type=rate",
+      "sha256": "22bca35e291f4afcb32fdd7dd2bc1fbb743c1e386a525ad0d34e18e774c109d9",
+      "raw_rate_count": 2143,
+      "terms": "https://www.newyorkfed.org/privacy/termsofuse.html"
+    },
+    "EFFR": {
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2018-04-03&endDate=2026-10-31&type=rate",
+      "sha256": "9a0d2c8094ab55312be613b2471e00a74ad0ae5bb7fa69f73929d741cccc81c9",
+      "raw_rate_count": 2155,
+      "terms": "https://www.newyorkfed.org/privacy/termsofuse.html"
+    }
+  },
+  "window_effective_days": 60
+}
